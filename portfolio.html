@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranav | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101827;
+            color: white;
+            line-height: 1.6;
+        }
+
+        nav {
+            background: #080d1b;
+            padding: 15px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            color: #38bdf8;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 18px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        #home {
+            min-height: 75vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 35px;
+            flex-wrap: wrap;
+            padding: 50px 8%;
+        }
+
+        .photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #38bdf8;
+        }
+
+        h1 span, .section-title span {
+            color: #38bdf8;
+        }
+
+        .hero {
+            max-width: 600px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #38bdf8;
+            color: #101827;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 50px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 25px;
+        }
+
+        .about {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            max-width: 700px;
+            margin: auto;
+            border-collapse: collapse;
+            background: #1e293b;
+        }
+
+        th, td {
+            border: 1px solid #475569;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background: #075985;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .two-columns {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        #contact {
+            text-align: center;
+        }
+
+        #contact a:not(.btn) {
+            color: #38bdf8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #080d1b;
+            color: #cbd5e1;
+        }
+
+        @media (max-width: 700px) {
+            nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav ul {
+                justify-content: center;
+            }
+
+            #home {
+                text-align: center;
+            }
+
+            .grid, .two-columns {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Pranav.</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <img src="1737203199178.jpg" alt="Pranav" class="photo">
+
+        <div class="hero">
+            <h1>Hello, I'm <span>Pranav Nitin Ithape</span></h1>
+            <p>Computer Engineering student at PCCOE, Pune.
+               Passionate about technology and creativity.</p>
+            <a href="#about" class="btn">Explore Portfolio</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="card about">
+            <p>I am from A. Nagar and completed my SSC and HSC
+            from Priyadarshani Public School and Junior College.
+            I am pursuing B.Tech in Computer Engineering at
+            Pimpri Chinchwad College of Engineering, Pune.
+            I enjoy learning new technologies and developing
+            my skills.</p>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2 class="section-title">My <span>Education</span></h2>
+        <table>
+            <tr>
+                <th>Sr. No.</th>
+                <th>Examination</th>
+                <th>Percentile</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>JEE Main</td>
+                <td>97.44%</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>CET</td>
+                <td>94.44%</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="hobbies">
+        <h2 class="section-title">My <span>Hobbies</span></h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Sketching</h3>
+                <p>Expressing creativity and improving focus
+                through drawing.</p>
+            </div>
+
+            <div class="card">
+                <h3>Sports</h3>
+                <p>Learning teamwork, discipline and
+                sportsmanship.</p>
+            </div>
+
+            <div class="card">
+                <h3>Cars and Bikes</h3>
+                <p>Exploring vehicle designs and technology.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Personal <span>Growth</span></h2>
+        <div class="two-columns">
+            <div class="card">
+                <h3>My Strengths</h3>
+                <p>Problem-solving<br>
+                   Adaptability<br>
+                   Attention to detail<br>
+                   Continuous learning</p>
+            </div>
+
+            <div class="card">
+                <h3>Areas to Improve</h3>
+                <p>Time management<br>
+                   Public speaking<br>
+                   Communication<br>
+                   Teamwork</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Let's <span>Connect</span></h2>
+        <p>Thank you for visiting my portfolio!</p>
+        <p>Email: <a href="mailto:Pranav2012@gmail.com">
+            Pranav2012@gmail.com</a></p>
+        <a href="mailto:Pranav2012@gmail.com" class="btn">
+            Contact Me
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Pranav Nitin Ithape</p>
+        <p>Keep Learning. Keep Growing.</p>
+        <a href="#home">Back to Top</a>
+    </footer>
+
+</body>
+</html>
